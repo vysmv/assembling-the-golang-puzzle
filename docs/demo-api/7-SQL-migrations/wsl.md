@@ -1,6 +1,6 @@
 # Настройка работы через `WSL`
 
-Я исхожу из того, что у вас установлен `Docker desktop` и `WSL` по [инструкции с официального сайта](https://docs.docker.com/desktop/setup/install/windows-install/).
+Я исхожу из того, что у вас установлен `Docker Desktop` и `WSL` по [инструкции с официального сайта](https://docs.docker.com/desktop/setup/install/windows-install/).
 
 А значит, сейчас нам нужно только ответить на вопрос, установлен ли уже дистрибутив `Linux`.
 
